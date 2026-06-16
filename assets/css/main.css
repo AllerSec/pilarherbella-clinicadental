@@ -80,6 +80,9 @@
   --sh-2: 0 6px 18px oklch(0.45 0.04 200 / .10), 0 2px 6px oklch(0.45 0.04 200 / .06);
   --sh-3: 0 18px 50px oklch(0.40 0.05 200 / .16), 0 6px 16px oklch(0.40 0.05 200 / .08);
 
+  /* photo treatment: a touch of saturation + warmth for livelier images */
+  --photo-filter: saturate(1.12) contrast(1.03) brightness(1.01);
+
   /* container */
   --container: 1200px;
   --gutter: clamp(1.1rem, 4vw, 3rem);
@@ -153,6 +156,26 @@ body {
 
 img, picture, svg, video { display: block; max-width: 100%; }
 img, video { height: auto; }
+
+/* Livelier content photos — subtle saturation/contrast, never on logos or icons.
+   Targets real photography (parallax images + gallery/feature/offer containers);
+   logos and UI icons keep their original look. */
+img[data-parallax],
+.hero__media img,
+.feature-row__media img,
+.treat-grid img,
+.offer-feature__img img {
+  filter: var(--photo-filter);
+  transition: filter .4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  img[data-parallax],
+  .hero__media img,
+  .feature-row__media img,
+  .treat-grid img,
+  .offer-feature__img img { transition: none; }
+}
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; cursor: pointer; border: none; background: none; }
 ul[role="list"] { list-style: none; padding: 0; }
