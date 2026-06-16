@@ -391,7 +391,7 @@ body.menu-open .mobile-nav a { opacity: 1; transform: none; }
   position: relative; z-index: 2;
   display: flex; align-items: center; width: 100%; min-height: inherit;
 }
-.hero__content { max-width: 36rem; }
+.hero__content { max-width: 36rem; padding-inline-start: clamp(.5rem, 2.5vw, 2.5rem); }
 .hero h1 { margin-bottom: 1.1rem; }
 .hero h1 .smile-word { position: relative; color: var(--teal); white-space: nowrap; }
 .hero h1 .smile-word svg { position: absolute; left: 0; right: 0; bottom: -.18em; width: 100%; height: .35em; overflow: visible; }
@@ -652,7 +652,7 @@ body.menu-open .mobile-nav a { opacity: 1; transform: none; }
   /* Hero becomes a vertical split: text on top, full-width photo filling the lower band */
   .hero { padding-bottom: 0; }
   .hero__grid { align-items: flex-start; padding-top: clamp(1rem, 4vh, 3rem); }
-  .hero__content { max-width: none; }
+  .hero__content { max-width: none; padding-inline-start: 0; }
   .hero__media {
     position: absolute; top: auto; right: 0; left: 0; bottom: 0;
     width: 100%; height: clamp(280px, 42vh, 440px);
