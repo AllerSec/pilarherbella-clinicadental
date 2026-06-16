@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada (404) | Clínica Dental Pilar Herbella</title>
+<meta name="description" content="La página que buscas no existe o se ha movido. Vuelve al inicio de la Clínica Dental Pilar Herbella en Irún.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#123f3a">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css">
+<style>
+  /* floating tooth idle motion */
+  .nf__tooth svg { animation: nf-float 4s ease-in-out infinite; }
+  @keyframes nf-float { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-16px) rotate(4deg); } }
+  @media (prefers-reduced-motion: reduce) { .nf__tooth svg { animation: none; } }
+  .nf__actions { display:flex; flex-wrap:wrap; gap:.8rem; justify-content:center; }
+  .nf__orb { position:absolute; border-radius:50%; background:radial-gradient(circle,rgba(205,234,228,.18),transparent 70%); pointer-events:none; }
+</style>
+</head>
+<body>
+<main class="nf" id="main">
+  <span class="nf__orb" style="width:380px;height:380px;left:-80px;top:-60px"></span>
+  <span class="nf__orb" style="width:300px;height:300px;right:-60px;bottom:-40px"></span>
+  <div style="position:relative;z-index:2">
+    <div class="nf__tooth" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 10c-7-5-16-4-19 3-2 5-1 11 1 19 1.5 6 2 14 5 19 2 3.5 5 2 6-2l3-12c.6-2.4 3.4-2.4 4 0l3 12c1 4 4 5.5 6 2 3-5 3.5-13 5-19 2-8 3-14 1-19-3-7-12-8-19-3-1 .7-1 .7-2 0z"/>
+        <circle cx="25" cy="30" r="1.6" fill="currentColor" stroke="none"/>
+        <circle cx="39" cy="30" r="1.6" fill="currentColor" stroke="none"/>
+        <path d="M26 40c2-3 10-3 12 0" opacity=".8"/>
+      </svg>
+    </div>
+    <h1>404</h1>
+    <p>Vaya… esta página se nos ha caído como un diente de leche.<br>No existe o se ha movido de sitio.</p>
+    <p style="margin-bottom:2rem">Te llevamos de vuelta al inicio en <span class="nf__count" id="count">8</span> segundos.</p>
+    <div class="nf__actions">
+      <a class="btn btn--lg btn--white" href="/">Volver al inicio</a>
+      <a class="btn btn--lg btn--phone" style="--bg-btn:var(--teal)" href="tel:+34943622691"><svg class="ico" aria-hidden="true" style="width:1.1em;height:1.1em"><use href="#i-phone"></use></svg> 943 62 26 91</a>
+    </div>
+  </div>
+</main>
+<script src="/assets/js/icons.js" defer></script>
+<script>
+  (function () {
+    var n = 8, el = document.getElementById("count");
+    var t = setInterval(function () {
+      n--; if (el) el.textContent = n;
+      if (n <= 0) { clearInterval(t); window.location.replace("/"); }
+    }, 1000);
+    // cancel auto-redirect if the user interacts (so they can read / click)
+    ["click", "keydown", "touchstart"].forEach(function (e) {
+      document.addEventListener(e, function () { clearInterval(t); if (el) el.parentElement.style.display = "none"; }, { once: true });
+    });
+  })();
+</script>
+</body>
+</html>

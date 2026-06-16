@@ -1,0 +1,15 @@
+{
+  "name": "Clínica Dental Pilar Herbella",
+  "short_name": "Pilar Herbella",
+  "description": "Clínica dental en Irún con más de 28 años de experiencia.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfefe",
+  "theme_color": "#2f9b91",
+  "icons": [
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

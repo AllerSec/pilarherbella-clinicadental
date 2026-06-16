@@ -1,0 +1,6 @@
+# Dev / QA artifacts — not part of the deployed site
+.qa/
+node_modules/
+package.json
+package-lock.json
+.impeccable/

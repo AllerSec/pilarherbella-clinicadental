@@ -1,0 +1,31 @@
+# robots.txt — Clínica Dental Pilar Herbella
+# https://pilarherbella.es/
+
+User-agent: *
+Allow: /
+Disallow: /contenido-pilarherbella/
+Disallow: /.qa/
+
+# AI / LLM crawlers — explicitly allowed (contenido público informativo)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://pilarherbella.es/sitemap.xml
